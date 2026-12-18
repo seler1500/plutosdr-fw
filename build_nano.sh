@@ -3,7 +3,8 @@
 # Usage: bash ~/adi-plutosdr-fw/build_nano.sh [make targets...]
 set -e
 cd "$(dirname "$0")"
-XSA=${XSA_FILE:-$HOME/kiseri/hdl-clean/projects/pluto_nano/pluto_nano.sdk/system_top.xsa}
+SELF_DIR=$(cd "$(dirname "$0")" && pwd)
+XSA=${XSA_FILE:-$SELF_DIR/../hdl/projects/pluto_nano/pluto_nano.sdk/system_top.xsa}
 export PATH="$PWD/buildroot/output/host/bin:$PWD/buildroot/output/host/sbin:$PATH"
 export CPATH="$PWD/buildroot/output/host/opt/ext-toolchain/include"
 export CMAKE_POLICY_VERSION_MINIMUM=3.5
