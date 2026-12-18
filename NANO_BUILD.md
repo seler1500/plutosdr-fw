@@ -9,7 +9,8 @@ the final RDAS FIT (`rdas_pluto.*`).
 - `build_nano.sh` — wrapper around `make` with `SKIP_LEGAL=1`,
   `VIVADO_SETTINGS=/nonexistent`, the buildroot host tools in `PATH`, `CPATH` pointing at
   the buildroot external toolchain headers, and `CMAKE_POLICY_VERSION_MINIMUM=3.5`.
-  Takes `XSA_FILE` (default: clean k-iseri `pluto_nano` XSA) and make targets
+  Takes `XSA_FILE` (default: looks for the clean `pluto_nano` XSA in a sibling
+  `../pluto-nano-hdl` or `../hdl` checkout) and make targets
   (default `build/pluto.frm build/pluto.dfu`).
 - `scripts/nano_prepare_build.sh` — prefetch `u-boot-2021.07.tar.bz2` (pinned sha256
   `312b7eea…`) into `buildroot/dl/uboot-tools/` and create the placeholder
